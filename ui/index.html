@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rust Desktop Starter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header class="header">
+        <div>
+          <h1>Rust Desktop Starter</h1>
+          <p class="subtitle">A Rust workspace inside a Tauri v2 window.</p>
+        </div>
+        <button id="theme-toggle" class="ghost" type="button">Dark mode</button>
+      </header>
+
+      <form id="greet-form" class="row">
+        <label class="sr-only" for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" autocomplete="off" maxlength="64" />
+        <button id="greet-button" type="submit">Greet me</button>
+      </form>
+
+      <p id="output" class="output" role="status" aria-live="polite">
+        Type a name and press Greet. The call goes through Rust and back.
+      </p>
+
+      <footer class="footer">
+        <span id="version">version 0.1.0</span>
+        <span id="last-name" class="muted"></span>
+      </footer>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

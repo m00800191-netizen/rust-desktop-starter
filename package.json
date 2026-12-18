@@ -1,0 +1,15 @@
+{
+  "name": "rust-desktop-starter",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Rust workspace + Tauri v2 desktop shell, with CI that builds Windows installers.",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:x64": "tauri build --target x86_64-pc-windows-msvc",
+    "build:x86": "tauri build --target i686-pc-windows-msvc"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
